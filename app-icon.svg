@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6AB5FF"/>
+      <stop offset="1" stop-color="#2F7FE0"/>
+    </linearGradient>
+    <filter id="ombre" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)" filter="url(#ombre)"/>
+  <!-- feuille au coin replié -->
+  <path d="M300 212 H620 L760 352 V776 a36 36 0 0 1 -36 36 H300 a36 36 0 0 1 -36 -36 V248 a36 36 0 0 1 36 -36 Z" fill="#fff" filter="url(#ombre)"/>
+  <path d="M620 212 V316 a36 36 0 0 0 36 36 H760 Z" fill="#CFE5FF"/>
+  <!-- titre Markdown « # » -->
+  <g stroke="#2F7FE0" stroke-width="32" stroke-linecap="round" fill="none">
+    <path d="M374 322 L352 462 M442 322 L420 462 M332 362 H470 M322 422 H460"/>
+  </g>
+  <!-- lignes de texte -->
+  <g stroke="#4CA3FF" stroke-width="34" stroke-linecap="round" fill="none">
+    <path d="M338 558 H686 M338 640 H686 M338 722 H556"/>
+  </g>
+</svg>
