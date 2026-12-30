@@ -14,7 +14,7 @@ export const fr = {
   "side.exportCsv": "Exporter en CSV…",
   "side.deleteFolder": "Supprimer le dossier…",
   "side.backup": "Sauvegarde",
-  "side.exportJson": "Exporter la bibliothèque (JSON)…",
+  "side.exportJson": "Exporter la bibliothèque (.zip)…",
   "side.exportAllMd": "Exporter tout en Markdown (dossier)…",
   "side.exportAllCsv": "Exporter tout en CSV…",
   "side.import": "Importer une sauvegarde…",

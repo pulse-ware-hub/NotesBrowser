@@ -15,7 +15,7 @@ export const en: Record<Key, string> = {
   "side.exportCsv": "Export as CSV…",
   "side.deleteFolder": "Delete folder…",
   "side.backup": "Backup",
-  "side.exportJson": "Export library (JSON)…",
+  "side.exportJson": "Export library (.zip)…",
   "side.exportAllMd": "Export everything as Markdown (folder)…",
   "side.exportAllCsv": "Export everything as CSV…",
   "side.import": "Import a backup…",
